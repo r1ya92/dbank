@@ -1,0 +1,150 @@
+html,
+body {
+  background-color: #12101C;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1 {
+  margin: 0;
+  color: #EDE9FE;
+  font-size: 40px;
+  font-weight: 700;
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+  letter-spacing: -0.5px;
+}
+
+label {
+  display: block;
+  color: rgba(237, 233, 254, 0.55);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+form {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.card {
+  background-color: #1B1830;
+  width: 340px;
+  margin: 60px auto 0;
+  border-radius: 20px;
+  padding: 24px;
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.brand {
+  color: #EDE9FE;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.balance-block {
+  text-align: left;
+  background-color: rgba(139, 92, 246, 0.08);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-bottom: 24px;
+}
+
+.balance-label {
+  display: block;
+  color: rgba(237, 233, 254, 0.5);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.field {
+  text-align: left;
+}
+
+input,
+textarea {
+  position: relative;
+  text-align: left;
+  display: block;
+  margin: 0;
+  border-radius: 10px;
+  border: 1px solid rgba(139, 92, 246, 0.25);
+  background-color: #12101C;
+  padding: 12px 14px;
+  width: 100%;
+  color: #EDE9FE;
+  box-sizing: border-box;
+  font-size: 15px;
+  transition: all 0.2s;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border: 1px solid #8B5CF6;
+  background-color: #16132A;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+#submit-btn {
+  display: block;
+  width: 100%;
+  text-decoration: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  border: none;
+  color: #EDE9FE;
+  background-color: #8B5CF6;
+  padding: 14px;
+  transition: all 0.2s;
+}
+
+#submit-btn:hover {
+  background-color: #A78BFA;
+}
+
+#submit-btn:disabled {
+  background-color: rgba(139, 92, 246, 0.2);
+  color: rgba(237, 233, 254, 0.4);
+  cursor: not-allowed;
+}
+
+textarea[name="address"] {
+  resize: none;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 2.7rem;
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+}
